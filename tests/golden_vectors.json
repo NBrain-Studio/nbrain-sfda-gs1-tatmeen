@@ -1,0 +1,52 @@
+[
+  {
+    "gtin14": "06281000001233",
+    "expiry_yymmdd": "280200",
+    "lot": "LOT-KSA-01",
+    "serial": "SN1000001",
+    "element_string": "]d201062810000012331728020010LOT-KSA-01\u001d21SN1000001",
+    "hri": "(01)06281000001233(17)280200(10)LOT-KSA-01(21)SN1000001",
+    "digital_link": "https://id.gs1.org/01/06281000001233/10/LOT-KSA-01/21/SN1000001?17=280200",
+    "expiry_date": "2028-02-29",
+    "compliant_on_2026_12_06": true,
+    "errors": []
+  },
+  {
+    "gtin14": "06291041500213",
+    "expiry_yymmdd": "270600",
+    "lot": "DXB-TAT-88",
+    "serial": "AE9988112",
+    "element_string": "]d201062910415002131727060010DXB-TAT-88\u001d21AE9988112",
+    "hri": "(01)06291041500213(17)270600(10)DXB-TAT-88(21)AE9988112",
+    "digital_link": "https://id.gs1.org/01/06291041500213/10/DXB-TAT-88/21/AE9988112?17=270600",
+    "expiry_date": "2027-06-30",
+    "compliant_on_2026_12_06": true,
+    "errors": []
+  },
+  {
+    "gtin14": "06081000223341",
+    "expiry_yymmdd": "291231",
+    "lot": "BH-NHRA-7",
+    "serial": "MN-445566",
+    "element_string": "]d201060810002233411729123110BH-NHRA-7\u001d21MN-445566",
+    "hri": "(01)06081000223341(17)291231(10)BH-NHRA-7(21)MN-445566",
+    "digital_link": "https://id.gs1.org/01/06081000223341/10/BH-NHRA-7/21/MN-445566?17=291231",
+    "expiry_date": "2029-12-31",
+    "compliant_on_2026_12_06": true,
+    "errors": []
+  },
+  {
+    "gtin14": "06221000998874",
+    "expiry_yymmdd": "260200",
+    "lot": "CAI-EDA-3",
+    "serial": "EG-777888",
+    "element_string": "]d201062210009988741726020010CAI-EDA-3\u001d21EG-777888",
+    "hri": "(01)06221000998874(17)260200(10)CAI-EDA-3(21)EG-777888",
+    "digital_link": "https://id.gs1.org/01/06221000998874/10/CAI-EDA-3/21/EG-777888?17=260200",
+    "expiry_date": "2026-02-28",
+    "compliant_on_2026_12_06": false,
+    "errors": [
+      "EXPIRED_PACK"
+    ]
+  }
+]

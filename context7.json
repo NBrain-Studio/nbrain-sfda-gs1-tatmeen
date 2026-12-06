@@ -1,0 +1,19 @@
+{
+  "projectTitle": "nbrain-sfda-gs1-tatmeen: MENA Pharmaceutical GS1 DataMatrix Serialization SDK (Saudi SFDA RSD, UAE Tatmeen, Bahrain NHRA)",
+  "description": "Zero-dependency GS1 DataMatrix / GS1-128 / GS1 Digital Link parser, encoder & regulatory pack auditor for Saudi SFDA RSD, UAE MoHAP Tatmeen & Bahrain NHRA in Python, JavaScript & Rust.",
+  "folders": [
+    "python",
+    "js",
+    "src",
+    "php",
+    "dotnet",
+    "tests"
+  ],
+  "excludeFolders": [
+    "node_modules",
+    "target",
+    "vendor",
+    "bin",
+    "obj"
+  ]
+}

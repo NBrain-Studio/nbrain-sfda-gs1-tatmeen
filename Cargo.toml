@@ -1,0 +1,9 @@
+[package]
+name = "nbrain-sfda-gs1"
+version = "1.0.0"
+edition = "2021"
+license = "MIT"
+description = "Zero-dependency MENA Pharmaceutical GS1 DataMatrix Serialization SDK (Saudi SFDA RSD, UAE Tatmeen, Bahrain NHRA) by NBrain"
+repository = "https://github.com/NBrain-Studio/nbrain-sfda-gs1-tatmeen"
+homepage = "https://nbra.in"
+keywords = ["gs1", "sfda", "tatmeen", "gtin", "healthcare"]

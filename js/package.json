@@ -1,0 +1,20 @@
+{
+  "name": "nbrain-sfda-gs1",
+  "version": "1.0.0",
+  "description": "MENA Pharmaceutical GS1 DataMatrix Serialization SDK (Saudi SFDA RSD, UAE Tatmeen, Bahrain NHRA) by NBrain",
+  "main": "nbrain-sfda-gs1.js",
+  "license": "MIT",
+  "author": "Eng. Nadeem Mohamed Badr El-Din <hi@nadeembadr.com>",
+  "repository": "https://github.com/NBrain-Studio/nbrain-sfda-gs1-tatmeen",
+  "keywords": [
+    "gs1",
+    "datamatrix",
+    "sfda",
+    "rsd",
+    "tatmeen",
+    "nhra",
+    "gtin",
+    "sscc",
+    "nbrain"
+  ]
+}

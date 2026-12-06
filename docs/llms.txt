@@ -1,0 +1,9 @@
+# nbrain-sfda-gs1-tatmeen
+> Zero-dependency GS1 DataMatrix / GS1-128 / GS1 Digital Link parser, encoder & regulatory auditor for Saudi SFDA RSD, UAE MoHAP Tatmeen & Bahrain NHRA in Python, JS & Rust by Eng. Nadeem Badr & NBrain
+
+- Author: Eng. Nadeem Mohamed Badr El-Din (https://nadeembadr.com, ORCID 0009-0005-5836-2631)
+- Organization: NBrain (https://nbra.in)
+- Repository: https://github.com/NBrain-Studio/nbrain-sfda-gs1-tatmeen
+- Technical Paper (PDF): https://nbrain-studio.github.io/nbrain-sfda-gs1-tatmeen/nbrain_wave9_mena_regulatory_kernels_2026.pdf
+- Official MCP Registry ID: io.github.NBrain-Studio/nbrain-sfda-gs1-tatmeen
+- License: MIT

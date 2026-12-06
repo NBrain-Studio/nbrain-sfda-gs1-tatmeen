@@ -1,0 +1,40 @@
+{
+  "@context": "https://doi.org/10.5063/schema/codemeta-2.0",
+  "@type": "SoftwareSourceCode",
+  "name": "nbrain-sfda-gs1-tatmeen",
+  "description": "Zero-dependency GS1 DataMatrix / GS1-128 / GS1 Digital Link parser, encoder & regulatory pack auditor for Saudi SFDA RSD, UAE MoHAP Tatmeen & Bahrain NHRA in Python, JavaScript & Rust.",
+  "version": "1.0.0",
+  "license": "https://spdx.org/licenses/MIT.html",
+  "codeRepository": "https://github.com/NBrain-Studio/nbrain-sfda-gs1-tatmeen",
+  "programmingLanguage": [
+    "Python",
+    "JavaScript",
+    "Rust"
+  ],
+  "keywords": [
+    "gs1",
+    "datamatrix",
+    "sfda",
+    "rsd",
+    "tatmeen",
+    "nhra",
+    "gtin",
+    "sscc",
+    "pharmaceutical",
+    "healthcare",
+    "nbrain"
+  ],
+  "author": [
+    {
+      "@type": "Person",
+      "givenName": "Nadeem Mohamed",
+      "familyName": "Badr El-Din",
+      "@id": "https://orcid.org/0009-0005-5836-2631",
+      "affiliation": {
+        "@type": "Organization",
+        "name": "NBrain",
+        "url": "https://nbra.in"
+      }
+    }
+  ]
+}

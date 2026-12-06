@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+title: "nbrain-sfda-gs1-tatmeen: MENA Pharmaceutical GS1 DataMatrix Serialization SDK (Saudi SFDA RSD, UAE Tatmeen, Bahrain NHRA)"
+message: "If you use this software, please cite it using the metadata below."
+type: software
+authors:
+  - family-names: "Badr El-Din"
+    given-names: "Nadeem Mohamed"
+    orcid: "https://orcid.org/0009-0005-5836-2631"
+    affiliation: "NBrain (nbra.in)"
+repository-code: "https://github.com/NBrain-Studio/nbrain-sfda-gs1-tatmeen"
+url: "https://nbra.in"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-06"
+keywords:
+  - "gs1"
+  - "datamatrix"
+  - "sfda"
+  - "rsd"
+  - "tatmeen"
+  - "nhra"
+  - "gtin"
+  - "sscc"
+  - "pharmaceutical"
+  - "healthcare"
+  - "nbrain"

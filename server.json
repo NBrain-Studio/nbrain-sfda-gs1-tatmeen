@@ -1,0 +1,17 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-10-17/server.schema.json",
+  "name": "io.github.NBrain-Studio/nbrain-sfda-gs1-tatmeen",
+  "description": "MENA Pharma GS1 DataMatrix SDK for Saudi SFDA RSD, UAE Tatmeen, Bahrain NHRA & SSCC-18",
+  "version": "1.0.0",
+  "repository": {
+    "url": "https://github.com/NBrain-Studio/nbrain-sfda-gs1-tatmeen",
+    "source": "github"
+  },
+  "websiteUrl": "https://nbrain-studio.github.io/nbrain-sfda-gs1-tatmeen/",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://nbra.in/mcp"
+    }
+  ]
+}
